@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Production ML and Agentic AI Architecture Pipeline">
+  <defs>
+    <linearGradient id="pipeBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060A14"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+    <linearGradient id="nodeFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111A2E"/>
+      <stop offset="100%" stop-color="#0A101F"/>
+    </linearGradient>
+    <linearGradient id="flowLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .flow-pulse {
+        stroke-dasharray: 10 14;
+        animation: dashFlow 1.8s linear infinite;
+      }
+      .feedback-pulse {
+        stroke-dasharray: 8 14;
+        animation: dashBack 2.8s linear infinite;
+      }
+      @keyframes dashFlow {
+        from { stroke-dashoffset: 48; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes dashBack {
+        from { stroke-dashoffset: 0; }
+        to { stroke-dashoffset: 44; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .flow-pulse, .feedback-pulse { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="218" rx="16" fill="url(#pipeBg)" stroke="#1E293B" stroke-width="1.3"/>
+
+  <!-- Header label -->
+  <text x="30" y="31" fill="#94A3B8" font-size="11" font-weight="600" letter-spacing="1.6" class="mono">REFERENCE ARCHITECTURE  //  CLOSED-LOOP PRODUCTION ML &amp; AGENTIC AI PIPELINE</text>
+  <text x="1170" y="31" text-anchor="end" fill="#10B981" font-size="10.5" font-weight="600" letter-spacing="1" class="mono">&#9679; TELEMETRY ACTIVE</text>
+
+  <!-- Animated connector rails between 5 nodes -->
+  <g stroke-width="2" fill="none">
+    <!-- Base rail -->
+    <line x1="224" y1="108" x2="976" y2="108" stroke="#1E293B"/>
+    <!-- Animated forward pulses -->
+    <line x1="224" y1="108" x2="254" y2="108" stroke="#F59E0B" class="flow-pulse"/>
+    <line x1="464" y1="108" x2="494" y2="108" stroke="#F59E0B" class="flow-pulse"/>
+    <line x1="704" y1="108" x2="734" y2="108" stroke="#06B6D4" class="flow-pulse"/>
+    <line x1="944" y1="108" x2="974" y2="108" stroke="#10B981" class="flow-pulse"/>
+  </g>
+
+  <!-- Closed-loop feedback path -->
+  <path d="M 1072 158 L 1072 184 Q 1072 192 1064 192 L 136 192 Q 128 192 128 184 L 128 162" fill="none" stroke="#334155" stroke-width="1.5"/>
+  <path d="M 1072 158 L 1072 184 Q 1072 192 1064 192 L 136 192 Q 128 192 128 184 L 128 162" fill="none" stroke="url(#flowLine)" stroke-width="1.5" stroke-opacity="0.7" class="feedback-pulse"/>
+  <polygon points="128,158 123,167 133,167" fill="#F59E0B"/>
+  <rect x="442" y="180" width="316" height="22" rx="11" fill="#0B1120" stroke="#1E293B" stroke-width="1"/>
+  <text x="600" y="195" text-anchor="middle" fill="#94A3B8" font-size="10" font-weight="600" letter-spacing="0.8" class="mono">CONTINUOUS DRIFT &#8594; RETRAIN &#8594; PROMOTE LOOP</text>
+
+  <!-- Node 01 -->
+  <g transform="translate(26, 54)">
+    <rect width="198" height="104" rx="12" fill="url(#nodeFill)" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="16" y="25" fill="#F59E0B" font-size="10" font-weight="700" letter-spacing="1.2" class="mono">STAGE 01</text>
+    <text x="16" y="48" fill="#F8FAFC" font-size="14" font-weight="700" class="sans">Ingest &amp; Context</text>
+    <text x="16" y="70" fill="#94A3B8" font-size="11" class="sans">Streaming, PDFs, APIs &amp;</text>
+    <text x="16" y="86" fill="#64748B" font-size="10.5" class="mono">Databricks · ChromaDB</text>
+  </g>
+
+  <!-- Node 02 -->
+  <g transform="translate(264, 54)">
+    <rect width="198" height="104" rx="12" fill="url(#nodeFill)" stroke="#F59E0B" stroke-opacity="0.4" stroke-width="1.2"/>
+    <text x="16" y="25" fill="#FBBF24" font-size="10" font-weight="700" letter-spacing="1.2" class="mono">STAGE 02</text>
+    <text x="16" y="48" fill="#F8FAFC" font-size="14" font-weight="700" class="sans">Agentic / Feature</text>
+    <text x="16" y="70" fill="#94A3B8" font-size="11" class="sans">State graphs, RAG, HITL</text>
+    <text x="16" y="86" fill="#64748B" font-size="10.5" class="mono">LangGraph · Pydantic</text>
+  </g>
+
+  <!-- Node 03 -->
+  <g transform="translate(502, 54)">
+    <rect width="198" height="104" rx="12" fill="url(#nodeFill)" stroke="#06B6D4" stroke-opacity="0.55" stroke-width="1.2"/>
+    <text x="16" y="25" fill="#22D3EE" font-size="10" font-weight="700" letter-spacing="1.2" class="mono">STAGE 03</text>
+    <text x="16" y="48" fill="#F8FAFC" font-size="14" font-weight="700" class="sans">Train &amp; Quantize</text>
+    <text x="16" y="70" fill="#94A3B8" font-size="11" class="sans">GBDT, VLMs &amp; INT8 PTQ</text>
+    <text x="16" y="86" fill="#64748B" font-size="10.5" class="mono">PyTorch 2 · LightGBM</text>
+  </g>
+
+  <!-- Node 04 -->
+  <g transform="translate(740, 54)">
+    <rect width="198" height="104" rx="12" fill="url(#nodeFill)" stroke="#06B6D4" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="16" y="25" fill="#67E8F9" font-size="10" font-weight="700" letter-spacing="1.2" class="mono">STAGE 04</text>
+    <text x="16" y="48" fill="#F8FAFC" font-size="14" font-weight="700" class="sans">Drift &amp; Eval Gates</text>
+    <text x="16" y="70" fill="#94A3B8" font-size="11" class="sans">R&#178;/PSI, tail-slice &amp; KL</text>
+    <text x="16" y="86" fill="#64748B" font-size="10.5" class="mono">MLflow · Multi-Seed CI</text>
+  </g>
+
+  <!-- Node 05 -->
+  <g transform="translate(978, 54)">
+    <rect width="196" height="104" rx="12" fill="url(#nodeFill)" stroke="#10B981" stroke-opacity="0.6" stroke-width="1.2"/>
+    <text x="16" y="25" fill="#34D399" font-size="10" font-weight="700" letter-spacing="1.2" class="mono">STAGE 05</text>
+    <text x="16" y="48" fill="#F8FAFC" font-size="14" font-weight="700" class="sans">Cloud Serve &amp; CI/CD</text>
+    <text x="16" y="70" fill="#94A3B8" font-size="11" class="sans">Atomic swap &amp; endpoints</text>
+    <text x="16" y="86" fill="#64748B" font-size="10.5" class="mono">FastAPI · Docker · K8s</text>
+  </g>
+</svg>

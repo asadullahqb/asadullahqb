@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210" role="img" aria-label="Core Architecture Capability Matrix">
+  <defs>
+    <linearGradient id="capBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1426"/>
+      <stop offset="100%" stop-color="#070B14"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .pill { fill: #111827; stroke: #273449; stroke-width: 1; }
+      .pillText { fill: #CBD5E1; font-size: 10.5px; font-weight: 500; }
+    </style>
+  </defs>
+
+  <!-- Panel 1: Cloud & MLOps -->
+  <g transform="translate(0, 4)">
+    <rect x="2" y="2" width="284" height="198" rx="14" fill="url(#capBg)" stroke="#1E293B" stroke-width="1.2"/>
+    <circle cx="24" cy="30" r="5" fill="#F59E0B"/>
+    <text x="38" y="34" fill="#F8FAFC" font-size="14" font-weight="700" class="sans">Cloud &amp; MLOps</text>
+    <text x="20" y="54" fill="#64748B" font-size="10.5" class="mono">PRODUCTION LIFECYCLE</text>
+
+    <rect x="20" y="70" width="66" height="26" rx="13" class="pill"/><text x="53" y="87" text-anchor="middle" class="mono pillText">AWS</text>
+    <rect x="94" y="70" width="90" height="26" rx="13" class="pill"/><text x="139" y="87" text-anchor="middle" class="mono pillText">Azure ML</text>
+    <rect x="192" y="70" width="74" height="26" rx="13" class="pill"/><text x="229" y="87" text-anchor="middle" class="mono pillText">Docker</text>
+
+    <rect x="20" y="106" width="102" height="26" rx="13" class="pill"/><text x="71" y="123" text-anchor="middle" class="mono pillText">Kubernetes</text>
+    <rect x="130" y="106" width="76" height="26" rx="13" class="pill"/><text x="168" y="123" text-anchor="middle" class="mono pillText">MLflow</text>
+    <rect x="214" y="106" width="52" height="26" rx="13" class="pill"/><text x="240" y="123" text-anchor="middle" class="mono pillText">GCP</text>
+
+    <rect x="20" y="142" width="128" height="26" rx="13" class="pill"/><text x="84" y="159" text-anchor="middle" class="mono pillText">GitHub Actions</text>
+    <rect x="156" y="142" width="110" height="26" rx="13" class="pill"/><text x="211" y="159" text-anchor="middle" class="mono pillText">Databricks</text>
+  </g>
+
+  <!-- Panel 2: Agentic AI & RAG -->
+  <g transform="translate(304, 4)">
+    <rect x="2" y="2" width="284" height="198" rx="14" fill="url(#capBg)" stroke="#1E293B" stroke-width="1.2"/>
+    <circle cx="24" cy="30" r="5" fill="#06B6D4"/>
+    <text x="38" y="34" fill="#F8FAFC" font-size="14" font-weight="700" class="sans">Agentic AI &amp; RAG</text>
+    <text x="20" y="54" fill="#64748B" font-size="10.5" class="mono">ORCHESTRATION &amp; GOVERNANCE</text>
+
+    <rect x="20" y="70" width="96" height="26" rx="13" class="pill"/><text x="68" y="87" text-anchor="middle" class="mono pillText">LangGraph</text>
+    <rect x="124" y="70" width="94" height="26" rx="13" class="pill"/><text x="171" y="87" text-anchor="middle" class="mono pillText">LangChain</text>
+
+    <rect x="20" y="106" width="88" height="26" rx="13" class="pill"/><text x="64" y="123" text-anchor="middle" class="mono pillText">ChromaDB</text>
+    <rect x="116" y="106" width="120" height="26" rx="13" class="pill"/><text x="176" y="123" text-anchor="middle" class="mono pillText">Azure OpenAI</text>
+
+    <rect x="20" y="142" width="82" height="26" rx="13" class="pill"/><text x="61" y="159" text-anchor="middle" class="mono pillText">OpenAI</text>
+    <rect x="110" y="142" width="82" height="26" rx="13" class="pill"/><text x="151" y="159" text-anchor="middle" class="mono pillText">Pydantic</text>
+    <rect x="200" y="142" width="66" height="26" rx="13" class="pill"/><text x="233" y="159" text-anchor="middle" class="mono pillText">HITL</text>
+  </g>
+
+  <!-- Panel 3: Applied ML & Edge Vision -->
+  <g transform="translate(608, 4)">
+    <rect x="2" y="2" width="284" height="198" rx="14" fill="url(#capBg)" stroke="#1E293B" stroke-width="1.2"/>
+    <circle cx="24" cy="30" r="5" fill="#10B981"/>
+    <text x="38" y="34" fill="#F8FAFC" font-size="14" font-weight="700" class="sans">Applied ML &amp; Edge</text>
+    <text x="20" y="54" fill="#64748B" font-size="10.5" class="mono">MODELING &amp; OPTIMIZATION</text>
+
+    <rect x="20" y="70" width="90" height="26" rx="13" class="pill"/><text x="65" y="87" text-anchor="middle" class="mono pillText">PyTorch 2</text>
+    <rect x="118" y="70" width="110" height="26" rx="13" class="pill"/><text x="173" y="87" text-anchor="middle" class="mono pillText">HuggingFace</text>
+
+    <rect x="20" y="106" width="86" height="26" rx="13" class="pill"/><text x="63" y="123" text-anchor="middle" class="mono pillText">LightGBM</text>
+    <rect x="114" y="106" width="76" height="26" rx="13" class="pill"/><text x="152" y="123" text-anchor="middle" class="mono pillText">XGBoost</text>
+    <rect x="198" y="106" width="68" height="26" rx="13" class="pill"/><text x="232" y="123" text-anchor="middle" class="mono pillText">INT8 PTQ</text>
+
+    <rect x="20" y="142" width="110" height="26" rx="13" class="pill"/><text x="75" y="159" text-anchor="middle" class="mono pillText">Monte Carlo</text>
+    <rect x="138" y="142" width="110" height="26" rx="13" class="pill"/><text x="193" y="159" text-anchor="middle" class="mono pillText">scikit-learn</text>
+  </g>
+
+  <!-- Panel 4: Product & Engineering -->
+  <g transform="translate(912, 4)">
+    <rect x="2" y="2" width="284" height="198" rx="14" fill="url(#capBg)" stroke="#1E293B" stroke-width="1.2"/>
+    <circle cx="24" cy="30" r="5" fill="#8B5CF6"/>
+    <text x="38" y="34" fill="#F8FAFC" font-size="14" font-weight="700" class="sans">Product &amp; Delivery</text>
+    <text x="20" y="54" fill="#64748B" font-size="10.5" class="mono">APIS, WEB &amp; MOBILE APPS</text>
+
+    <rect x="20" y="70" width="76" height="26" rx="13" class="pill"/><text x="58" y="87" text-anchor="middle" class="mono pillText">Python</text>
+    <rect x="104" y="70" width="78" height="26" rx="13" class="pill"/><text x="143" y="87" text-anchor="middle" class="mono pillText">FastAPI</text>
+    <rect x="190" y="70" width="60" height="26" rx="13" class="pill"/><text x="220" y="87" text-anchor="middle" class="mono pillText">SQL</text>
+
+    <rect x="20" y="106" width="102" height="26" rx="13" class="pill"/><text x="71" y="123" text-anchor="middle" class="mono pillText">TypeScript</text>
+    <rect x="130" y="106" width="68" height="26" rx="13" class="pill"/><text x="164" y="123" text-anchor="middle" class="mono pillText">React</text>
+    <rect x="206" y="106" width="60" height="26" rx="13" class="pill"/><text x="236" y="123" text-anchor="middle" class="mono pillText">Prefect</text>
+
+    <rect x="20" y="142" width="78" height="26" rx="13" class="pill"/><text x="59" y="159" text-anchor="middle" class="mono pillText">Flutter</text>
+    <rect x="106" y="142" width="88" height="26" rx="13" class="pill"/><text x="150" y="159" text-anchor="middle" class="mono pillText">Supabase</text>
+    <rect x="202" y="142" width="64" height="26" rx="13" class="pill"/><text x="234" y="159" text-anchor="middle" class="mono pillText">Vercel</text>
+  </g>
+</svg>
